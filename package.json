@@ -1,0 +1,13 @@
+{
+  "name": "vdot-runner",
+  "version": "1.0.0",
+  "description": "Running performance math in plain JavaScript: VDOT fitness score, race-time prediction (Daniels-Gilbert and Riegel), and Daniels training paces. Zero dependencies.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": { "test": "node test/test.js" },
+  "keywords": ["running","vdot","daniels","riegel","marathon","pace","race-prediction","training-paces","jack-daniels"],
+  "author": "Dor (Smart Runner)",
+  "license": "MIT",
+  "homepage": "https://runnerapp.pro/tools/vdot-calculator",
+  "repository": { "type": "git", "url": "git+https://github.com/dortaldt/vdot-runner.git" }
+}
